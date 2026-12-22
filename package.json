@@ -1,0 +1,8 @@
+{
+  "name": "natively-jina-embeddings",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Jina embeddings plugin delivered through Natively's extension host 'embedding' capability (PR-4).",
+  "exports": { ".": "./dist/index.js" }
+}

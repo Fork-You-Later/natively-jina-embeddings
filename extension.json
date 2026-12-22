@@ -1,0 +1,38 @@
+{
+  "id": "jina-embeddings",
+  "name": "Jina Local Embeddings",
+  "version": "0.1.0",
+  "apiVersion": "1",
+  "type": "embedding",
+  "entrypoint": "dist/index.js",
+  "author": "Natively community",
+  "homepage": "https://github.com/Natively-AI-assistant/natively-jina-embeddings",
+  "engines": { "natively": ">=3.3.1" },
+  "permissions": ["filesystem.models"],
+  "models": [
+    {
+      "key": "jina-embeddings-v3-onnx",
+      "format": "onnx",
+      "source": "huggingface",
+      "repo": "jinaai/jina-embeddings-v3",
+      "file": "model.onnx",
+      "repoPath": "onnx/model_quantized.onnx",
+      "approxBytes": 540000000,
+      "revision": "0000000000000000000000000000000000000000",
+      "sha256": null,
+      "license": {
+        "spdx": "CC-BY-NC-4.0",
+        "url": "https://huggingface.co/jinaai/jina-embeddings-v3/resolve/main/LICENSE",
+        "redistributable": true,
+        "commercialUseRestricted": true,
+        "requiresAcknowledgement": false
+      }
+    }
+  ],
+  "config": {
+    "dimensions": 1024,
+    "pooling": "mean",
+    "normalize": true,
+    "dtype": "q8"
+  }
+}
